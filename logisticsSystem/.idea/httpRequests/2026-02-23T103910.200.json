@@ -1,0 +1,35 @@
+{
+  "code": "0",
+  "message": "",
+  "data": {
+    "returnCode": 0,
+    "returnMessage": "Success",
+    "values": "[7]",
+    "returnObject": [
+      7
+    ],
+    "returnABIObject": [
+      {
+        "name": "",
+        "type": "VALUE",
+        "valueType": "UINT",
+        "numericValue": {
+          "value": 7,
+          "typeAsString": "uint256"
+        },
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": null,
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": false
+      }
+    ]
+  }
+}

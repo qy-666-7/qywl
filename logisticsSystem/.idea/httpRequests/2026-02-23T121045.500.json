@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-02-23 12:10:45",
+  "status": 500,
+  "error": "Internal Server Error",
+  "message": "Cann't encode in encodeMethodFromObject with appropriate interface ABI, please check your method name or ABI file",
+  "path": "/logistics/assignDrivers"
+}

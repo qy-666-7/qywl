@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-02-22 19:12:09",
+  "status": 500,
+  "error": "Internal Server Error",
+  "message": "Could not write JSON: (was java.lang.NullPointerException); nested exception is com.fasterxml.jackson.databind.JsonMappingException: (was java.lang.NullPointerException) (through reference chain: com.logistics.blockchain.logisticsSystem.model.CommonResponse[\"data\"]->org.fisco.bcos.sdk.transaction.model.dto.CallResponse[\"returnABIObject\"]->java.util.ArrayList[0]->org.fisco.bcos.sdk.abi.wrapper.ABIObject[\"dynamic\"])",
+  "path": "/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders"
+}

@@ -1,0 +1,145 @@
+{
+  "code": "0",
+  "message": "",
+  "data": {
+    "returnCode": 0,
+    "returnMessage": "Success",
+    "values": "[\"qq\",\"ww\",\"qq\",\"123\",\"ww\",\"321\"]",
+    "returnObject": [
+      "qq",
+      "ww",
+      "qq",
+      "123",
+      "ww",
+      "321"
+    ],
+    "returnABIObject": [
+      {
+        "name": "fromLocation",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "qq",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      },
+      {
+        "name": "toLocation",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "ww",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      },
+      {
+        "name": "shipperName",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "qq",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      },
+      {
+        "name": "shipperPhone",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "123",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      },
+      {
+        "name": "receiverName",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "ww",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      },
+      {
+        "name": "receiverPhone",
+        "type": "VALUE",
+        "valueType": "STRING",
+        "numericValue": null,
+        "bytesValue": null,
+        "bytesLength": 0,
+        "addressValue": null,
+        "boolValue": null,
+        "dynamicBytesValue": null,
+        "stringValue": {
+          "value": "321",
+          "typeAsString": "string"
+        },
+        "listType": null,
+        "listValues": null,
+        "listLength": 0,
+        "listValueType": null,
+        "structFields": null,
+        "dynamic": true
+      }
+    ]
+  }
+}

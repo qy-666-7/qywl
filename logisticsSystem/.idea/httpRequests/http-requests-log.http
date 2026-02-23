@@ -1,0 +1,566 @@
+GET http://localhost:8080/logistics/driver/0x2e3d05205d475a8332db77abaffe0db095285386/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T153235.200.json
+
+###
+
+GET http://localhost:8080/logistics/driver/0x2e3d05205d475a8332db77abaffe0db095285386/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T152335.200.json
+
+###
+
+GET http://localhost:8080/logistics/driver/0x2e3d05205d475a8332db77abaffe0db095285386/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T151854.200.json
+
+###
+
+GET http://localhost:8080/logistics/driver
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T150245.500.json
+
+###
+
+GET http://localhost:8080/logistics/driverInfos
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T150153.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x2e3d05205d475a8332db77abaffe0db095285386/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T145939.200.json
+
+###
+
+POST http://localhost:8080/logistics/assignDrivers
+Content-Type: application/json
+Content-Length: 302
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "orderId": 2,
+  "d1": "0x2e3d05205d475a8332db77abaffe0db095285386",
+  "d2": "0x0000000000000000000000000000000000000000",
+  "d3": "0x0000000000000000000000000000000000000000",
+  "d4": "0x0000000000000000000000000000000000000000",
+  "d5": "0x0000000000000000000000000000000000000000",
+  "count": 1
+}
+
+<> 2026-02-23T122219.200.json
+
+###
+
+POST http://localhost:8080/logistics/assignDrivers
+Content-Type: application/json
+Content-Length: 302
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "orderId": 1,
+  "d1": "0x2e3d05205d475a8332db77abaffe0db095285386",
+  "d2": "0x0000000000000000000000000000000000000000",
+  "d3": "0x0000000000000000000000000000000000000000",
+  "d4": "0x0000000000000000000000000000000000000000",
+  "d5": "0x0000000000000000000000000000000000000000",
+  "count": 1
+}
+
+<> 2026-02-23T121232.200.json
+
+###
+
+POST http://localhost:8080/logistics/assignDrivers
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "orderId": "1",
+  "d1": "0x2e3d05205d475a8332db77abaffe0db095285386",
+  "d2": "",
+  "d3": "",
+  "d4": "",
+  "d5": "",
+  "count": "1"
+}
+
+<> 2026-02-23T121045.500.json
+
+###
+
+POST http://localhost:8080/logistics/assignDrivers
+Content-Type: application/json
+Content-Length: 136
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "orderId": "1",
+  "d1": "0x2e3d05205d475a8332db77abaffe0db095285386",
+  "d2": "",
+  "d3": "",
+  "d4": "",
+  "d5": "",
+  "count": 1
+}
+
+<> 2026-02-23T121035.500.json
+
+###
+
+POST http://localhost:8080/logistics/assignDrivers
+Content-Type: application/json
+Content-Length: 134
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "orderId": 1,
+  "d1": "0x2e3d05205d475a8332db77abaffe0db095285386",
+  "d2": "",
+  "d3": "",
+  "d4": "",
+  "d5": "",
+  "count": 1
+}
+
+<> 2026-02-23T120943.500.json
+
+###
+
+GET http://localhost:8080/logistics/orderCount
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T103910.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-23T102629.200.json
+
+###
+
+GET http://localhost:8080/logistics/order/6
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T203333.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T203329.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T201518.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T201440.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T201423.200.json
+
+###
+
+GET http://localhost:8080/logistics/order/6
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T201355.200.json
+
+###
+
+GET http://localhost:8080/logistics/order/2
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T200957.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T200654.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T200511.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T195044.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T194549.200.json
+
+###
+
+GET http://localhost:8080/logistics/order/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T194021.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T194004.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T193718.200.json
+
+###
+
+GET http://localhost:8080/logistics/order/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T193703.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T193606.200.json
+
+###
+
+POST http://localhost:8080/logistics/createOrder
+Content-Type: application/json
+Content-Length: 171
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "_receiver": "0xa572a753eefe5b9c3ed7be2920c3423137c74096",
+  "_from": "uq",
+  "_to": "ww",
+  "_sName": "qq",
+  "_sPhone": "123",
+  "_rName": "ww",
+  "_rPhone": "321"
+}
+
+<> 2026-02-22T193601.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T193529.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T192934.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T192851.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T192832.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T191631.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T191443.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T191426.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T191227.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T191209.500.json
+
+###
+
+GET http://localhost:8080/logistics/stringInfos?arg0=1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190912.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190908.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190850.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190331.200.json
+
+###
+
+GET http://localhost:8080/logistics/stringInfos?arg0=1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190304.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T190256.200.json
+
+###
+
+GET http://localhost:8080/logistics/user/0xa572a753eefe5b9c3ed7be2920c3423137c74096/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T185954.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T185932.500.json
+
+###
+
+GET http://localhost:8080/logistics/user/0x224171ee3206410d4aced38bd5ac22459555c9ca/orders
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T185641.500.json
+
+###
+
+GET http://localhost:8080/logistics/order/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T185618.200.json
+
+###
+
+GET http://localhost:8080/logistics/stringInfos?arg0=1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2024.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-02-22T185429.200.json
+
+###
+
