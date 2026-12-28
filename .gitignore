@@ -1,0 +1,41 @@
+# ---------- 前端依赖与构建产物 ----------
+/logistics-frontend/node_modules/
+/logistics-frontend/dist/
+/logistics-frontend/dist-ssr/
+/logistics-frontend/coverage/
+/logistics-frontend/.vscode/
+/logistics-frontend/.idea/
+/logistics-frontend/.eslintcache
+/logistics-frontend/*.local
+/logistics-frontend/*.tsbuildinfo
+
+# ---------- 后端构建产物与 IDE / 工具目录 ----------
+/logisticsSystem/build/
+/logisticsSystem/bin/
+/logisticsSystem/dist/
+/logisticsSystem/out/
+/logisticsSystem/target/
+/logisticsSystem/.gradle/
+/logisticsSystem/.idea/
+/logisticsSystem/.qoder/
+/logisticsSystem/.feisuan/
+
+# ---------- 运行时数据 ----------
+/logisticsSystem/uploads/
+logs/
+*.log
+
+# ---------- 本地环境与密钥 ----------
+.env
+.env.*
+*密钥*
+
+# ---------- 论文 / 文档 / 压缩包等非源码资料 ----------
+/文本/
+/报告说明.txt
+/*.zip
+/*.7z
+/*.pdf
+/*.docx
+/*.pptx
+/*.html
